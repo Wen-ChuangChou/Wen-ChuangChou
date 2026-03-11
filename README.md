@@ -7,7 +7,7 @@ This is my hands-on space for building, testing, and sharing AI projects. Here, 
 Explore some of my completed projects and their impactful outcomes:
 
 1.  **LLM Distillation:** Supervised Fine-Tuning on Distilled Data ([Open-R1](https://github.com/Wen-ChuangChou/open-r1/tree/Qwen2.5-7B_SFT))
-2.  **AI Agent:** Agentic RAG Implementation ([Agentic_RAG](https://github.com/Wen-ChuangChou/Agentic_RAG/tree/optimize/agent))
+2.  **AI Agent:** Agentic RAG Implementation ([Agentic_RAG](https://github.com/Wen-ChuangChou/Agentic_RAG))
 3.  **Sentiment Analysis:** Assessing Emotional Tone in Text ([Sentiment Analysis](https://github.com/Wen-ChuangChou/sentiment_analysis))
 4.  **Bike Traffic Prediction:** Forecasting Urban Mobility Patterns ([Predict-Bike-Traffic](https://github.com/Wen-ChuangChou/Predict-Bike-Traffic))
 5.  **Speaker Identification:** Uncovering Voice Patterns ([Speaker Identification](https://github.com/Wen-ChuangChou/Speaker-identification))
