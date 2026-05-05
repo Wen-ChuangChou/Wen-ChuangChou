@@ -6,13 +6,14 @@ This is my hands-on space for building, testing, and sharing AI projects. Here, 
 
 Explore some of my completed projects and their impactful outcomes:
 
-1.  **AI Agent:** Agentic RAG Implementation ([Agentic_RAG](https://github.com/Wen-ChuangChou/Agentic_RAG))
-2.  **vLLM Inference:** Local, cluster-based LLM serving for autonomous agent workflows ([Multi-GPU vLLM deployment](https://github.com/Wen-ChuangChou/Agentic-RAG-vLLM-inference))
-3.  **LLM Distillation:** Post-training small LLMs on Distilled Data ([LLM Distillation](https://github.com/Wen-ChuangChou/open-r1/tree/Qwen2.5-7B_SFT))
-4.  **Sentiment Analysis:** Assessing Emotional Tone in Text ([Sentiment Analysis](https://github.com/Wen-ChuangChou/sentiment_analysis))
-5.  **Bike Traffic Prediction:** Forecasting Urban Mobility Patterns ([Predict-Bike-Traffic](https://github.com/Wen-ChuangChou/Predict-Bike-Traffic))
-6.  **Speaker Identification:** Uncovering Voice Patterns ([Speaker Identification](https://github.com/Wen-ChuangChou/Speaker-identification))
-7.  **Anime Face Generator:** Creating Stylized Character Portraits ([Anime Face Generator](https://github.com/Wen-ChuangChou/Anime-face-generator))
+1.  **Autonomous Multi-Agent Orchestration：Tackle the GAIA (General AI Assistants) benchmark ([Multi-Agent](https://github.com/Wen-ChuangChou/Multi-Agent-GAIA))
+2.  **AI Agent:** Agentic RAG Implementation ([Agentic_RAG](https://github.com/Wen-ChuangChou/Agentic_RAG))
+3.  **vLLM Inference:** Local, cluster-based LLM serving for autonomous agent workflows ([Multi-GPU vLLM deployment](https://github.com/Wen-ChuangChou/Agentic-RAG-vLLM-inference))
+4.  **LLM Distillation:** Post-training small LLMs on Distilled Data ([LLM Distillation](https://github.com/Wen-ChuangChou/open-r1/tree/Qwen2.5-7B_SFT))
+5.  **Sentiment Analysis:** Assessing Emotional Tone in Text ([Sentiment Analysis](https://github.com/Wen-ChuangChou/sentiment_analysis))
+6.  **Bike Traffic Prediction:** Forecasting Urban Mobility Patterns ([Predict-Bike-Traffic](https://github.com/Wen-ChuangChou/Predict-Bike-Traffic))
+7.  **Speaker Identification:** Uncovering Voice Patterns ([Speaker Identification](https://github.com/Wen-ChuangChou/Speaker-identification))
+8.  **Anime Face Generator:** Creating Stylized Character Portraits ([Anime Face Generator](https://github.com/Wen-ChuangChou/Anime-face-generator))
 
 ### 🛠️ Currently in Progress
 
