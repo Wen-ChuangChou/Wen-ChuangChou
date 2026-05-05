@@ -6,7 +6,7 @@ This is my hands-on space for building, testing, and sharing AI projects. Here, 
 
 Explore some of my completed projects and their impactful outcomes:
 
-1.  **Autonomous Multi-Agent Orchestration：Tackle the GAIA (General AI Assistants) benchmark ([Multi-Agent](https://github.com/Wen-ChuangChou/Multi-Agent-GAIA))
+1.  **Autonomous Multi-Agent Orchestration：** Tackle the GAIA (General AI Assistants) benchmark ([Multi-Agent](https://github.com/Wen-ChuangChou/Multi-Agent-GAIA))
 2.  **AI Agent:** Agentic RAG Implementation ([Agentic_RAG](https://github.com/Wen-ChuangChou/Agentic_RAG))
 3.  **vLLM Inference:** Local, cluster-based LLM serving for autonomous agent workflows ([Multi-GPU vLLM deployment](https://github.com/Wen-ChuangChou/Agentic-RAG-vLLM-inference))
 4.  **LLM Distillation:** Post-training small LLMs on Distilled Data ([LLM Distillation](https://github.com/Wen-ChuangChou/open-r1/tree/Qwen2.5-7B_SFT))
